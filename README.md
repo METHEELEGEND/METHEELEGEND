@@ -1,7 +1,7 @@
 <!-- README.md -->
 
 <div align="center">
-  <img src="https://your-logo-url.gif" alt="Custom Animated Logo" width="200" height="200" style="border-radius: 20%; animation: spin 5s linear infinite;" />
+  <img src="https://" alt="Custom Animated Logo" width="200" height="200" style="border-radius: 20%; animation: spin 5s linear infinite;" />
   <h1 style="color: #8e44ad; font-family: 'Orbitron', sans-serif; font-size: 2.5em;">
     Welcome to My Cyberpunk Technological Universe
   </h1>
